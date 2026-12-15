@@ -34,8 +34,8 @@
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
-    "@react-router/node": "^8.5.0",
-    "@react-router/serve": "^8.5.0",
+    "@react-router/node": "^8.5.4",
+    "@react-router/serve": "^8.5.4",
     "@striped-skins/api": "^1.0.0",
     "@striped-skins/models": "^1.0.0",
     "@striped-skins/viewer": "^1.0.0",
@@ -45,12 +45,12 @@
     "react-colorful": "^5.8.1",
     "react-dom": "^19.3.1",
     "react-i18next": "^17.1.10",
-    "react-router": "^8.5.0",
+    "react-router": "^8.5.4",
     "remix-i18next": "^8.0.0"
   },
   "devDependencies": {
     "@playwright/test": "^1.64.1",
-    "@react-router/dev": "^8.5.0",
+    "@react-router/dev": "^8.5.4",
     "@tailwindcss/vite": "^4.3.3",
     "@types/node": "^24.0.0",
     "@types/react": "^19.3.0",
